@@ -1,0 +1,80 @@
+<!doctype html>
+<!--
+  One app page: About, Privacy or Terms. build.ps1 fills the {{...}} slots.
+
+  THE APPS PARSE THIS PAGE. One Page and Manuscript download the published
+  policy and set it in their own type, so this structure is a contract, not
+  just a layout:
+
+    <main>            the document region - the apps read inside it
+    <h1>              the document's title
+    <h2>              a section; three or more, or the app refuses the page
+    header, nav, footer   skipped by the parsers - keep chrome outside <main>
+
+  Manuscript's documents also carry classes the parser reads: num, effective,
+  intro, short, warning, legalese. Change any of this and both apps fall back
+  to the older text built into them, with nothing to tell us it happened.
+  Check with the app's parser after a structural change (manuscript's
+  LegalHtmlTest, one-page's LegalHtmlTest), not by eye.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Ayat — One ayah a day, and the whole Qur&#39;an to read</title>
+<meta name="description" content="One Ayat for One Ayat, an Android app by Zilloris.">
+<link rel="canonical" href="https://zilloris.com/one-ayat/">
+<meta property="og:title" content="One Ayat — One ayah a day, and the whole Qur&#39;an to read">
+<meta property="og:url" content="https://zilloris.com/one-ayat/">
+<link rel="icon" href="/assets/icons/one-ayat.png" type="image/png">
+<link rel="stylesheet" href="/assets/app-base.css">
+<link rel="stylesheet" href="/assets/themes/one-ayat.css">
+</head>
+<body class="app-one-ayat doc-about">
+
+<header class="apphead">
+  <div class="inner">
+    <a class="brand" href="/one-ayat/">
+      <img class="brand-icon" src="/assets/icons/one-ayat.png" alt="" width="48" height="48">
+      <span class="brand-name">One Ayat</span>
+    </a>
+    <nav class="tabs" aria-label="One Ayat"><a href="/one-ayat/" aria-current="page">About</a><a href="/one-ayat/privacy/">Privacy</a><a href="/one-ayat/terms/">Terms</a></nav>
+  </div>
+</header>
+
+<main class="page">
+  <h1><span class="mark">One Ayat</span></h1>
+  <p class="status">In development</p>
+  <div class="body">
+<p class="lede">One ayah of the Qur'an each day, in Arabic, with the translation you choose.</p>
+<p>Each day One Ayat gives you a single ayah, in Arabic with its translation beneath. No ayah repeats until you have been given all 6,236. Read it on its own, or open its surah and keep reading from there.</p>
+
+<h2>The whole Qur'an</h2>
+<p>All 114 surahs, ready to read with no connection at all. Each surah opens where you left off, your saved ayat are one tap away, and you can mark how far you have read &mdash; a surah at a time, or up to the ayah where you stopped.</p>
+
+<h2>The translation you choose</h2>
+<p>Saheeh International, the Urdu of Fateh Muhammad Jalandhry and an English transliteration are inside the app from the start. Add more from over a hundred translations in more than forty languages, including eight in Urdu, set in Nastaliq. Read several at once, in the order you like. Every translation is listed by the name of its translator, and by nothing else.</p>
+
+<h2>The text, as published</h2>
+<p>The Arabic is the <a href="https://tanzil.net">Tanzil Project</a>'s Uthmani text, stored exactly as Tanzil publishes it. The basmala is set as a surah's heading and each pause mark is drawn over the word it belongs to, the way a printed mushaf does it &mdash; but the text itself is never changed. The app has a page that says where every word comes from, and shows Tanzil's own notice in full.</p>
+
+<h2>Misbah, the lamp</h2>
+<p>A small lamp keeps you company. Each day you read, it lights one of its seven stars. Miss a day and the stars rest, but the flame never goes out.</p>
+
+<h2>Quiet by design</h2>
+<p>One reminder a day, at a time you choose, and only if you turn it on. Search the Arabic without typing a single vowel mark. Light and dark, and sizes for the Arabic and the translation that are yours to set.</p>
+
+<h2>What stays yours</h2>
+<p>There is no account. What you read, save and mark stays on your phone, and the app goes online for one thing only: downloading a translation you ask for. It is free, with no advertising and nothing to buy. The details are in the <a href="/one-ayat/privacy/">privacy policy</a>.</p>
+  </div>
+</main>
+
+<footer class="appfoot">
+  <div class="inner">
+    <span>One Ayat is made by <a href="/">Zilloris</a></span>
+    <a href="mailto:support@zilloris.com">support@zilloris.com</a>
+  </div>
+</footer>
+
+</body>
+</html>

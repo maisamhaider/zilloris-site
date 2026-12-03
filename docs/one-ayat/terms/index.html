@@ -1,0 +1,84 @@
+<!doctype html>
+<!--
+  One app page: About, Privacy or Terms. build.ps1 fills the {{...}} slots.
+
+  THE APPS PARSE THIS PAGE. One Page and Manuscript download the published
+  policy and set it in their own type, so this structure is a contract, not
+  just a layout:
+
+    <main>            the document region - the apps read inside it
+    <h1>              the document's title
+    <h2>              a section; three or more, or the app refuses the page
+    header, nav, footer   skipped by the parsers - keep chrome outside <main>
+
+  Manuscript's documents also carry classes the parser reads: num, effective,
+  intro, short, warning, legalese. Change any of this and both apps fall back
+  to the older text built into them, with nothing to tell us it happened.
+  Check with the app's parser after a structural change (manuscript's
+  LegalHtmlTest, one-page's LegalHtmlTest), not by eye.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Use — One Ayat</title>
+<meta name="description" content="Terms of Use for One Ayat, an Android app by Zilloris.">
+<link rel="canonical" href="https://zilloris.com/one-ayat/terms/">
+<meta property="og:title" content="Terms of Use — One Ayat">
+<meta property="og:url" content="https://zilloris.com/one-ayat/terms/">
+<link rel="icon" href="/assets/icons/one-ayat.png" type="image/png">
+<link rel="stylesheet" href="/assets/app-base.css">
+<link rel="stylesheet" href="/assets/themes/one-ayat.css">
+</head>
+<body class="app-one-ayat doc-terms">
+
+<header class="apphead">
+  <div class="inner">
+    <a class="brand" href="/one-ayat/">
+      <img class="brand-icon" src="/assets/icons/one-ayat.png" alt="" width="48" height="48">
+      <span class="brand-name">One Ayat</span>
+    </a>
+    <nav class="tabs" aria-label="One Ayat"><a href="/one-ayat/">About</a><a href="/one-ayat/privacy/">Privacy</a><a href="/one-ayat/terms/" aria-current="page">Terms</a></nav>
+  </div>
+</header>
+
+<main class="page">
+  <h1><span class="mark">Terms of Use</span></h1>
+
+  <div class="body">
+<p><strong>App:</strong> One Ayat (<code>com.zilloris.oneayat</code>)<br>
+<strong>Updated:</strong> 13 October 2026<br>
+<strong>Contact:</strong> <a href="mailto:support@zilloris.com">support@zilloris.com</a></p>
+
+<h2>Using the app</h2>
+<p>One Ayat shows one ayah of the Qur'an each day, and the whole Qur'an to read around it. There is no account. The app is free: it carries no advertising and has nothing to buy.</p>
+
+<h2>The Qur'an text</h2>
+<p>The Arabic is the Tanzil Project's Uthmani text (<a href="https://tanzil.net">tanzil.net</a>), Copyright &copy; 2007&ndash;2026 Tanzil Project, used under the Creative Commons Attribution 3.0 licence and Tanzil's terms of use. The app stores it exactly as Tanzil publishes it. For reading, the basmala that opens a surah is shown as its heading, and each pause mark is drawn over the word before it; the text itself is not changed. Tanzil's full notice is inside the app, under Settings, in &ldquo;Where the text comes from&rdquo;.</p>
+
+<h2>Translations</h2>
+<p>Each translation is the work of its named translator or publisher and remains theirs. They are gathered by the Tanzil Project at <a href="https://tanzil.net/trans/">tanzil.net/trans</a>, which offers them for reading and study and not for profit, and One Ayat downloads one only when you ask for it, from api.alquran.cloud. Translations are shown as published, listed by the translator's name alone, for your own reading. That is also why the app takes no money of any kind.</p>
+
+<h2>Your reading record</h2>
+<p>The days you read, the ayat you mark, and the lamp that keeps them are a record on your phone, for you. It is not a score and it is not compared with anyone.</p>
+
+<h2>No warranty</h2>
+<p>The app is provided as it is. Data kept on one phone can be lost with it. To the extent the law allows, the app and its author are not liable for lost data or lost time.</p>
+
+<h2>Changes</h2>
+<p>These terms may change with a future version, and the date above changes with them.</p>
+
+<h2>Contact</h2>
+<p>Questions about these terms: <a href="mailto:support@zilloris.com">support@zilloris.com</a></p>
+  </div>
+</main>
+
+<footer class="appfoot">
+  <div class="inner">
+    <span>One Ayat is made by <a href="/">Zilloris</a></span>
+    <a href="mailto:support@zilloris.com">support@zilloris.com</a>
+  </div>
+</footer>
+
+</body>
+</html>

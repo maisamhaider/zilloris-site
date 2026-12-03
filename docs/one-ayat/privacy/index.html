@@ -1,0 +1,107 @@
+<!doctype html>
+<!--
+  One app page: About, Privacy or Terms. build.ps1 fills the {{...}} slots.
+
+  THE APPS PARSE THIS PAGE. One Page and Manuscript download the published
+  policy and set it in their own type, so this structure is a contract, not
+  just a layout:
+
+    <main>            the document region - the apps read inside it
+    <h1>              the document's title
+    <h2>              a section; three or more, or the app refuses the page
+    header, nav, footer   skipped by the parsers - keep chrome outside <main>
+
+  Manuscript's documents also carry classes the parser reads: num, effective,
+  intro, short, warning, legalese. Change any of this and both apps fall back
+  to the older text built into them, with nothing to tell us it happened.
+  Check with the app's parser after a structural change (manuscript's
+  LegalHtmlTest, one-page's LegalHtmlTest), not by eye.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — One Ayat</title>
+<meta name="description" content="Privacy Policy for One Ayat, an Android app by Zilloris.">
+<link rel="canonical" href="https://zilloris.com/one-ayat/privacy/">
+<meta property="og:title" content="Privacy Policy — One Ayat">
+<meta property="og:url" content="https://zilloris.com/one-ayat/privacy/">
+<link rel="icon" href="/assets/icons/one-ayat.png" type="image/png">
+<link rel="stylesheet" href="/assets/app-base.css">
+<link rel="stylesheet" href="/assets/themes/one-ayat.css">
+</head>
+<body class="app-one-ayat doc-privacy">
+
+<header class="apphead">
+  <div class="inner">
+    <a class="brand" href="/one-ayat/">
+      <img class="brand-icon" src="/assets/icons/one-ayat.png" alt="" width="48" height="48">
+      <span class="brand-name">One Ayat</span>
+    </a>
+    <nav class="tabs" aria-label="One Ayat"><a href="/one-ayat/">About</a><a href="/one-ayat/privacy/" aria-current="page">Privacy</a><a href="/one-ayat/terms/">Terms</a></nav>
+  </div>
+</header>
+
+<main class="page">
+  <h1><span class="mark">Privacy Policy</span></h1>
+
+  <div class="body">
+<p><strong>App:</strong> One Ayat (<code>com.zilloris.oneayat</code>)<br>
+<strong>Updated:</strong> 17 November 2026<br>
+<strong>Contact:</strong> <a href="mailto:support@zilloris.com">support@zilloris.com</a></p>
+
+<h2>The short version</h2>
+<p>What One Ayat knows stays on your phone. There is no account, and the app sends nothing about you or your reading to us: we have no server for it to send to. The app uses the network for one thing only, downloading a translation when you ask for one.</p>
+
+<h2>What the app stores, and where</h2>
+<p>In the app's own private storage on your phone:</p>
+<ul>
+<li>the Qur'an text, and the translations you have added</li>
+<li>the ayah the app gave you on each day you opened it, and when you marked it read</li>
+<li>your bookmarks, how far you have read in each surah, and your place in each one</li>
+<li>your settings: theme, text sizes, the reminder time, and the order of your translations</li>
+</ul>
+<p>The app does not upload any of it.</p>
+
+<h2>What leaves the phone</h2>
+<p><strong>Adding a translation.</strong> The app downloads it from api.alquran.cloud. Like any web request, that server sees your phone's IP address and which translation was asked for. Nothing else is sent: no identifier, and nothing about what you read.</p>
+<p><strong>Sharing.</strong> When you tap share, Android hands that one ayat, or the app's link, to the app you choose.</p>
+<p>That is all. This version contains no analytics, no crash reporting, no advertising and no advertising identifier. If that ever changes, this policy changes first, before the version that changes it is released.</p>
+
+<h2>Notifications</h2>
+<p>If you turn on the daily reminder, the app schedules one notification a day on your phone, at the time you chose. It needs Android's notification permission, and you can turn it off in the app's Settings or in Android at any time. The app also carries the permissions its scheduler declares so that the reminder survives a restart. They are used for nothing else.</p>
+
+<h2>Backup</h2>
+<p>If Android backup is switched on, Android can copy part of this app's data into your own Google account: the days you read, your bookmarks, your places, the ayat you marked read, which translations you chose, and your settings. It is your account, not ours; we have no way to see it, and you can turn it off in Android's backup settings.</p>
+<p>The Qur'an text and the translations are <strong>not</strong> copied. They are large, and Android gives an app one small allowance for everything it backs up; filling it with text that the app can simply write again would put your reading record at risk. On a new phone, One Ayat prepares the text again from what is inside the app, downloads any translation you add, and puts your record back behind it.</p>
+<p>Moving directly from one phone to another is different: there is no such limit, so that transfer carries the text as well, and nothing has to be prepared again.</p>
+
+<h2>Your own backup file</h2>
+<p>You can also ask One Ayat to keep a copy of the same record &mdash; your days, bookmarks, places, the ayat you marked read and which translations you chose &mdash; in <strong>one file you choose yourself</strong>, every day, every week or every month, over Wi-Fi only or over mobile data as well.</p>
+<p>You pick that file with Android's own file picker, and it is yours: on the phone, on a memory card, or in a cloud app such as Google Drive. The app has no account, no sign-in and no storage of its own, so nothing goes to us, and we cannot see the file or know where you put it. If you pick a file inside Google Drive, One Ayat hands the copy to the Drive app on your phone, and Drive uploads it under your own Google account and your own Drive settings.</p>
+<p>The Qur'an text and the translations are not in that file either, for the same reason as above.</p>
+<p>You can switch it off, change the file, or ask for a backup right now, at any time, in Settings.</p>
+
+<h2>Deleting your data</h2>
+<p>To remove a bookmark, tap it again. To remove everything, uninstall the app or clear its storage in Android's settings. A copy that Android backup has already taken is removed through Android's backup settings, because it is in your Google account, which the app cannot reach.</p>
+
+<h2>Children</h2>
+<p>One Ayat is not directed at children and collects no personal information from anyone.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the date above changes with it, and the copy inside the app is updated with the app.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:support@zilloris.com">support@zilloris.com</a></p>
+  </div>
+</main>
+
+<footer class="appfoot">
+  <div class="inner">
+    <span>One Ayat is made by <a href="/">Zilloris</a></span>
+    <a href="mailto:support@zilloris.com">support@zilloris.com</a>
+  </div>
+</footer>
+
+</body>
+</html>

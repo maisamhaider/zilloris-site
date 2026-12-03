@@ -127,6 +127,17 @@
       "statusText": "In development",
       "accent": "#FC3458",
       "icon": "kasrat/design/icon/final/play-icon-512.png"
+    },
+    {
+      "id": "one-ayat",
+      "name": "One Ayat",
+      "onPlay": false,
+      "pages": true,
+      "line": "One ayah a day, and the whole Qur'an to read.",
+      "status": "dev",
+      "statusText": "In development",
+      "accent": "#4E6A1F",
+      "icon": "one-ayat/marketing/covers/images/icon-512.png"
     }
   ]
 }
