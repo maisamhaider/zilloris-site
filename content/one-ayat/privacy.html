@@ -6,11 +6,11 @@
      that line stays where it is. -->
 <h2>One Ayat — Privacy Policy</h2>
 <p><strong>App:</strong> One Ayat (<code>com.zilloris.oneayat</code>)<br>
-<strong>Updated:</strong> 17 November 2026<br>
+<strong>Updated:</strong> 6 December 2026<br>
 <strong>Contact:</strong> <a href="mailto:support@zilloris.com">support@zilloris.com</a></p>
 
 <h2>The short version</h2>
-<p>What One Ayat knows stays on your phone. There is no account, and the app sends nothing about you or your reading to us: we have no server for it to send to. The app uses the network for one thing only, downloading a translation when you ask for one.</p>
+<p>What One Ayat knows stays on your phone. There is no account, and the app never sends us what you read. It uses the network for three things: downloading a translation when you ask for one, reporting a crash so it can be fixed, and asking where this policy lives and whether a newer version exists.</p>
 
 <h2>What the app stores, and where</h2>
 <p>In the app's own private storage on your phone:</p>
@@ -25,7 +25,11 @@
 <h2>What leaves the phone</h2>
 <p><strong>Adding a translation.</strong> The app downloads it from api.alquran.cloud. Like any web request, that server sees your phone's IP address and which translation was asked for. Nothing else is sent: no identifier, and nothing about what you read.</p>
 <p><strong>Sharing.</strong> When you tap share, Android hands that one ayat, or the app's link, to the app you choose.</p>
-<p>That is all. This version contains no analytics, no crash reporting, no advertising and no advertising identifier. If that ever changes, this policy changes first, before the version that changes it is released.</p>
+<p><strong>Crash reports.</strong> If One Ayat stops unexpectedly, it sends a report to Firebase Crashlytics, which is Google&rsquo;s. The report says where in the code it broke, with the kind of phone, the Android version, how much memory was free and how long the app had been running. It does not carry the ayah you were reading, your days, your bookmarks, your translations or any text of yours. It is there so that a fault can be fixed rather than guessed at.</p>
+
+<p><strong>Settings the app reads.</strong> When it starts, One Ayat asks Firebase Remote Config for a few values: where this policy and the terms live, and whether a newer version should be offered. That is the app reading, not sending &mdash; nothing about you goes with the request, though like any web request the server sees your phone&rsquo;s address.</p>
+
+<p>This version contains no analytics, no advertising and no advertising identifier. If that ever changes, this policy changes first, before the version that changes it is released.</p>
 
 <h2>Notifications</h2>
 <p>If you turn on the daily reminder, the app schedules one notification a day on your phone, at the time you chose. It needs Android's notification permission, and you can turn it off in the app's Settings or in Android at any time. The app also carries the permissions its scheduler declares so that the reminder survives a restart. They are used for nothing else.</p>
