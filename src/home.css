@@ -17,8 +17,8 @@ a{color:inherit;text-underline-offset:3px}
 .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-block:22px;font-family:var(--mono);font-size:13px;color:var(--ink-3)}
 .top b{font-family:var(--disp);font-weight:800;font-size:24px;letter-spacing:-.02em;color:var(--ink)}
 .mast{padding-block:clamp(40px,8vw,96px) clamp(36px,6vw,64px)}
-h1{font-family:var(--disp);font-weight:800;letter-spacing:-.04em;line-height:.92;font-size:clamp(52px,10vw,136px);margin:0}
-.promise{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:1px solid var(--line)}
+h1{font-family:var(--disp);font-weight:800;letter-spacing:-.04em;line-height:.95;font-size:clamp(44px,8vw,112px);margin:0;max-width:12ch;text-wrap:balance}
+.promise{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));border-top:1px solid var(--line)}
 .promise li{padding:16px 16px 0 0;border-right:1px solid var(--line);margin-right:16px;font-size:20px;line-height:1.25}
 .promise li:last-child{border-right:0}
 .promise small{display:block;font-family:var(--mono);font-size:12px;color:var(--ink-3);margin-bottom:6px}
