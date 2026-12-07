@@ -1,6 +1,7 @@
 # zilloris.com
 
-The studio's website: every app in one place, in the studio's own look (the same
+The studio's website and the brand's home: the promises in BRAND.md, and every app on Play
+on a dark shelf in its own colours, type, Play link and QR code. The studio look (the same
 tokens and fonts as the Shelf and the channel covers).
 
 ## What it costs: nothing

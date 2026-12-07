@@ -1,5 +1,5 @@
 {
-  "note": "The apps on zilloris.com. Only apps with a build uploaded to Google Play are shown (owner's rule, 22 Sep 2026): set onPlay to true the day an app's first build goes up. Apps with pages=true also get /<id>/ (About), /<id>/privacy/ and /<id>/terms/, built from content/<id>/ in that app's own look (src/themes/<id>.css). 'blogger' records the old policy URLs, which Play and the apps still point at until they are switched; the Blogger posts are left untouched. Every line is public, so it follows the claim rules. Icon paths are relative to C:\\my\\Claude. 'status' is one of testing, soon, dev, design.",
+  "note": "The apps on zilloris.com. Only apps with a build uploaded to Google Play are shown (owner's rule, 22 Sep 2026): set onPlay to true the day an app's first build goes up. Apps with pages=true also get /<id>/ (About), /<id>/privacy/ and /<id>/terms/, built from content/<id>/ in that app's own look (src/themes/<id>.css). 'blogger' records the old policy URLs, which Play and the apps still point at until they are switched; the Blogger posts are left untouched. Every line is public, so it follows the claim rules. Icon paths are relative to C:\\my\\Claude. 'status' is one of testing, soon, dev, design. 'tile' is how the app sits on the home page shelf, in its own colours and display font, taken from its theme in src/themes/ (onAccent is the text colour that reads on its accent).",
   "apps": [
     {
       "id": "one-page",
@@ -11,6 +11,7 @@
       "statusText": "On Google Play",
       "package": "com.zilloris.onepage",
       "accent": "#F7E339",
+      "tile": { "ground": "#F8F5EE", "ink": "#211C15", "onAccent": "#211C15", "font": "Bricolage Grotesque", "weight": 800 },
       "icon": "one-page/store/icon-512.png",
       "blogger": {
         "privacy": "https://zilloris.blogspot.com/2026/09/one-page-privacy-policy.html",
@@ -27,6 +28,7 @@
       "statusText": "On Google Play",
       "package": "com.zilloris.manuscript",
       "accent": "#C8332B",
+      "tile": { "ground": "#FBF9F3", "ink": "#1C1916", "onAccent": "#FFFFFF", "font": "Instrument Sans", "weight": 600 },
       "icon": "manuscript/store/graphics/ic_play_512.png",
       "blogger": {
         "privacy": "https://zilloris.blogspot.com/2026/09/manuscript-privacy-policy.html",
@@ -43,6 +45,7 @@
       "statusText": "Beta on Google Play",
       "package": "com.zilloris.notebolt.notepad.notes",
       "accent": "#56C2DC",
+      "tile": { "ground": "#FAFAF8", "ink": "#2E2A24", "onAccent": "#1A1A18", "font": "Inter", "weight": 600 },
       "icon": "note-taking/Store Asset NoteBolt/play-ready/v1_0_2/icon_512_playstore.png",
       "blogger": {
         "privacy": "https://zilloris.blogspot.com/2026/09/note-taking-privacy-policy.html",
@@ -70,6 +73,7 @@
       "statusText": "On Google Play",
       "package": "com.zilloris.sabr",
       "accent": "#D89A2B",
+      "tile": { "ground": "#EEEAE1", "ink": "#101418", "onAccent": "#101418", "font": "Cormorant Garamond", "weight": 500, "italic": true },
       "icon": "sabr/design/icon/export/store/play-store-512.png"
     },
     {
@@ -82,6 +86,7 @@
       "statusText": "On Google Play",
       "package": "com.zilloris.arkiv",
       "accent": "#3F6FB0",
+      "tile": { "ground": "#F2EDE4", "ink": "#33302A", "onAccent": "#FFFFFF", "font": "Rubik", "weight": 600 },
       "icon": "arkiv/store/play/icon-512.png"
     },
     {

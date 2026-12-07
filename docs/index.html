@@ -3,108 +3,90 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zilloris — small Android apps</title>
-<meta name="description" content="Zilloris makes small Android apps. One thing each, no noise.">
+<title>Zilloris — Android apps that each do one job</title>
+<meta name="description" content="Zilloris makes Android apps that each do one job. Free, no ads, nothing to buy inside, no account needed.">
 <link rel="canonical" href="https://zilloris.com/">
+<meta name="theme-color" content="#141618">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://zilloris.com/">
 <meta property="og:title" content="Zilloris">
-<meta property="og:description" content="Small Android apps. One thing each, no noise.">
+<meta property="og:description" content="Android apps that each do one job. Free, no ads, no account needed.">
 <meta property="og:image" content="https://zilloris.com/assets/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/bricolage-grotesque-800.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="/home.css">
+<style>
+@font-face{font-family:'Bricolage Grotesque';font-weight:800;font-display:swap;src:url(/assets/fonts/home-bricolage-grotesque-800.ttf) format('truetype')}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:500;font-display:swap;src:url(/assets/fonts/home-cormorant-garamond-italic.ttf) format('truetype')}
+@font-face{font-family:'Instrument Sans';font-weight:600;font-display:swap;src:url(/assets/fonts/home-instrument-sans-600.ttf) format('truetype')}
+@font-face{font-family:'Inter';font-weight:600;font-display:swap;src:url(/assets/fonts/home-inter-600.ttf) format('truetype')}
+@font-face{font-family:'Rubik';font-weight:600;font-display:swap;src:url(/assets/fonts/home-rubik-600.ttf) format('truetype')}
+</style>
 </head>
 <body>
-
-<header class="mast">
-  <div class="wrap">
-    <p class="eyebrow">An Android app studio</p>
-    <h1 class="wordmark">Zilloris</h1>
-    <p class="tagline">Small Android apps. One thing each, no noise.</p>
-  </div>
+<!-- Every sentence here is a promise checked in code: see BRAND.md before changing one. -->
+<div class="wrap top"><b>Zilloris</b><span>An Android app studio</span></div>
+<header class="wrap mast">
+  <h1>One app.<br>One job.</h1>
+  <ul class="promise" aria-label="What every Zilloris app promises">
+    <li><small>01</small>Free, with nothing to buy inside.</li>
+    <li><small>02</small>No ads. Not one.</li>
+    <li><small>03</small>No account needed.</li>
+    <li><small>04</small>Every app has its own look.</li>
+  </ul>
 </header>
-
 <main>
-  <section class="section" aria-labelledby="apps-h">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="apps-h">The apps</h2>
-        <span class="count">5 apps</span>
-      </div>
-      <ul class="apps">
-        <li class="app" style="--accent:#F7E339">
-          <img class="icon" src="/assets/icons/one-page.png" alt="" width="72" height="72" loading="lazy">
-          <div>
-            <h3><a href="/one-page/">One Page</a></h3>
-            <p class="line">Read one page a day.</p>
-            <div class="meta">
-              <span class="status live">On Google Play</span>
-              <span class="links"><a class="play" href="https://play.google.com/store/apps/details?id=com.zilloris.onepage">Google Play</a><a href="/one-page/">About</a><a href="/one-page/privacy/">Privacy</a><a href="/one-page/terms/">Terms</a></span>
-            </div>
-          </div>
+  <section class="wrap" aria-labelledby="shelf-h">
+    <div class="shelf-head"><h2 id="shelf-h">On Google Play</h2><span>5 apps</span></div>
+    <ul class="shelf">
+        <li class="tile" style="--accent:#F7E339;--g:#F8F5EE;--i:#211C15;--on:#211C15;--f:'Bricolage Grotesque';--w:800">
+          <img class="icon" src="/assets/icons/one-page.png" alt="" width="72" height="72">
+          <h3 class="name">One Page</h3>
+          <p class="line">Read one page a day.</p>
+          <div class="install"><a class="get" href="https://play.google.com/store/apps/details?id=com.zilloris.onepage">On Google Play<span class="arrow" aria-hidden="true"> &#8594;</span></a><img class="qr" src="/assets/qr/one-page.svg" alt="QR code: One Page on Google Play" width="92" height="92" loading="lazy"></div>
+          <nav class="more" aria-label="One Page"><a href="/one-page/">About</a><a href="/one-page/privacy/">Privacy</a><a href="/one-page/terms/">Terms</a></nav>
         </li>
-        <li class="app" style="--accent:#C8332B">
-          <img class="icon" src="/assets/icons/manuscript.png" alt="" width="72" height="72" loading="lazy">
-          <div>
-            <h3><a href="/manuscript/">Manuscript</a></h3>
-            <p class="line">Write one page a day until the draft is done.</p>
-            <div class="meta">
-              <span class="status live">On Google Play</span>
-              <span class="links"><a class="play" href="https://play.google.com/store/apps/details?id=com.zilloris.manuscript">Google Play</a><a href="/manuscript/">About</a><a href="/manuscript/privacy/">Privacy</a><a href="/manuscript/terms/">Terms</a></span>
-            </div>
-          </div>
+        <li class="tile" style="--accent:#C8332B;--g:#FBF9F3;--i:#1C1916;--on:#FFFFFF;--f:'Instrument Sans';--w:600">
+          <img class="icon" src="/assets/icons/manuscript.png" alt="" width="72" height="72">
+          <h3 class="name">Manuscript</h3>
+          <p class="line">Write one page a day until the draft is done.</p>
+          <div class="install"><a class="get" href="https://play.google.com/store/apps/details?id=com.zilloris.manuscript">On Google Play<span class="arrow" aria-hidden="true"> &#8594;</span></a><img class="qr" src="/assets/qr/manuscript.svg" alt="QR code: Manuscript on Google Play" width="92" height="92" loading="lazy"></div>
+          <nav class="more" aria-label="Manuscript"><a href="/manuscript/">About</a><a href="/manuscript/privacy/">Privacy</a><a href="/manuscript/terms/">Terms</a></nav>
         </li>
-        <li class="app" style="--accent:#56C2DC">
-          <img class="icon" src="/assets/icons/note-bolt.png" alt="" width="72" height="72" loading="lazy">
-          <div>
-            <h3><a href="/note-bolt/">Note Bolt</a></h3>
-            <p class="line">A notepad and to-do lists.</p>
-            <div class="meta">
-              <span class="status testing">Beta on Google Play</span>
-              <span class="links"><a class="play" href="https://play.google.com/store/apps/details?id=com.zilloris.notebolt.notepad.notes">Google Play</a><a href="/note-bolt/">About</a><a href="/note-bolt/privacy/">Privacy</a><a href="/note-bolt/terms/">Terms</a></span>
-            </div>
-          </div>
+        <li class="tile" style="--accent:#56C2DC;--g:#FAFAF8;--i:#2E2A24;--on:#1A1A18;--f:'Inter';--w:600">
+          <img class="icon" src="/assets/icons/note-bolt.png" alt="" width="72" height="72">
+          <h3 class="name">Note Bolt</h3>
+          <p class="line">A notepad and to-do lists.</p>
+          <div class="install"><a class="get" href="https://play.google.com/store/apps/details?id=com.zilloris.notebolt.notepad.notes">Beta on Google Play<span class="arrow" aria-hidden="true"> &#8594;</span></a><img class="qr" src="/assets/qr/note-bolt.svg" alt="QR code: Note Bolt on Google Play" width="92" height="92" loading="lazy"></div>
+          <nav class="more" aria-label="Note Bolt"><a href="/note-bolt/">About</a><a href="/note-bolt/privacy/">Privacy</a><a href="/note-bolt/terms/">Terms</a></nav>
         </li>
-        <li class="app" style="--accent:#D89A2B">
-          <img class="icon" src="/assets/icons/sabr.png" alt="" width="72" height="72" loading="lazy">
-          <div>
-            <h3><a href="/sabr/">Sabr</a></h3>
-            <p class="line">Quit one habit, build another.</p>
-            <div class="meta">
-              <span class="status live">On Google Play</span>
-              <span class="links"><a class="play" href="https://play.google.com/store/apps/details?id=com.zilloris.sabr">Google Play</a><a href="/sabr/">About</a><a href="/sabr/privacy/">Privacy</a><a href="/sabr/terms/">Terms</a></span>
-            </div>
-          </div>
+        <li class="tile" style="--accent:#D89A2B;--g:#EEEAE1;--i:#101418;--on:#101418;--f:'Cormorant Garamond';--w:500;--fs:italic">
+          <img class="icon" src="/assets/icons/sabr.png" alt="" width="72" height="72">
+          <h3 class="name">Sabr</h3>
+          <p class="line">Quit one habit, build another.</p>
+          <div class="install"><a class="get" href="https://play.google.com/store/apps/details?id=com.zilloris.sabr">On Google Play<span class="arrow" aria-hidden="true"> &#8594;</span></a><img class="qr" src="/assets/qr/sabr.svg" alt="QR code: Sabr on Google Play" width="92" height="92" loading="lazy"></div>
+          <nav class="more" aria-label="Sabr"><a href="/sabr/">About</a><a href="/sabr/privacy/">Privacy</a><a href="/sabr/terms/">Terms</a></nav>
         </li>
-        <li class="app" style="--accent:#3F6FB0">
-          <img class="icon" src="/assets/icons/arkiv.png" alt="" width="72" height="72" loading="lazy">
-          <div>
-            <h3><a href="/arkiv/">Arkiv</a></h3>
-            <p class="line">A safe place for your family&#39;s papers.</p>
-            <div class="meta">
-              <span class="status live">On Google Play</span>
-              <span class="links"><a class="play" href="https://play.google.com/store/apps/details?id=com.zilloris.arkiv">Google Play</a><a href="/arkiv/">About</a><a href="/arkiv/privacy/">Privacy</a><a href="/arkiv/terms/">Terms</a></span>
-            </div>
-          </div>
+        <li class="tile" style="--accent:#3F6FB0;--g:#F2EDE4;--i:#33302A;--on:#FFFFFF;--f:'Rubik';--w:600">
+          <img class="icon" src="/assets/icons/arkiv.png" alt="" width="72" height="72">
+          <h3 class="name">Arkiv</h3>
+          <p class="line">A safe place for your family&#39;s papers.</p>
+          <div class="install"><a class="get" href="https://play.google.com/store/apps/details?id=com.zilloris.arkiv">On Google Play<span class="arrow" aria-hidden="true"> &#8594;</span></a><img class="qr" src="/assets/qr/arkiv.svg" alt="QR code: Arkiv on Google Play" width="92" height="92" loading="lazy"></div>
+          <nav class="more" aria-label="Arkiv"><a href="/arkiv/">About</a><a href="/arkiv/privacy/">Privacy</a><a href="/arkiv/terms/">Terms</a></nav>
         </li>
-      </ul>
+    </ul>
+  </section>
+  <section class="wrap who" aria-labelledby="who-h">
+    <h2 id="who-h">Who makes these</h2>
+    <div>
+      <p>Zilloris is an independent Android app studio, founded by Maisam Haider. Each app solves one problem, wears its own colours, and keeps the same four promises.</p>
+      <p>Questions, bugs, ideas: write to us.</p>
+      <a class="mail" href="mailto:support@zilloris.com">support@zilloris.com</a>
     </div>
   </section>
-
-  <section class="wrap note" aria-labelledby="test-h">
-    <h2 id="test-h">Try one before it's public</h2>
-    <p>Google Play asks every new app to run a closed test first. If you'd like to be one of our testers, write to us and we'll send you the link.</p>
-    <p><a class="mail" href="mailto:support@zilloris.com">support@zilloris.com</a></p>
-  </section>
 </main>
-
-<footer class="wrap">
-  <span>© 2026 Zilloris</span>
-  <a href="mailto:support@zilloris.com">support@zilloris.com</a>
-</footer>
-
+<footer class="wrap"><span>© 2026 Zilloris</span><span>This site sets no cookies.</span></footer>
 </body>
 </html>

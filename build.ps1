@@ -2,7 +2,8 @@
 #
 #   apps.json         which apps appear, and what each card says
 #   src/index.html    the page, with <!--APPS--> and friends filled in here
-#   src/site.css      the studio look (shared with the Shelf and the covers)
+#   src/home.css      the home page: dark studio, each app on the shelf in its own colours
+#   src/site.css      the studio look of the 404 page (shared with the Shelf and the covers)
 #   content/<id>/     each app's About, Privacy and Terms (src/app-page.html + src/themes/)
 #
 # Icons come straight from each app's own repo, resized to 192px so the page
@@ -12,7 +13,6 @@
 # docs/ is rebuilt from scratch every run: edit src/ and apps.json, never docs/.
 #
 # Usage: powershell -ExecutionPolicy Bypass -File build.ps1
-
 $ErrorActionPreference = 'Stop'
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 $root = Split-Path -Parent $here                 # C:\my\Claude
@@ -28,6 +28,7 @@ foreach ($d in 'docs', 'docs\assets\fonts', 'docs\assets\icons') {
 }
 
 Copy-Item (Join-Path $here 'src\site.css')    $docs
+Copy-Item (Join-Path $here 'src\home.css')    $docs
 Copy-Item (Join-Path $here 'src\404.html')    $docs
 Copy-Item (Join-Path $here 'src\favicon.svg') $docs
 Copy-Item (Join-Path $here 'src\app-base.css') (Join-Path $docs 'assets\app-base.css')
@@ -93,6 +94,48 @@ foreach ($a in @($data.apps) + @($paged | Where-Object { -not $_.onPlay })) {
   else         { Copy-Item $src $dst; $warnings += "ffmpeg not found - $($a.name)'s icon copied at full size" }
 }
 
+# ---- QR codes and the shelf's cut-down fonts (tools/home-assets.py) -------
+& python (Join-Path $here 'tools\home-assets.py') $docs (Join-Path $here 'apps.json')
+if ($LASTEXITCODE) { throw 'tools/home-assets.py failed (needs Python with segno and fontTools)' }
+
+# ---- the shelf: each app in its own colours and type ------------------------
+$playUrl = { param($a) "https://play.google.com/store/apps/details?id=$($a.package)" }
+$fontFaces = @{}
+$shelf = foreach ($a in $data.apps) {
+  $t = $a.tile
+  $style = "--accent:$(Esc $a.accent)"
+  if ($t) {
+    $style += ";--g:$(Esc $t.ground);--i:$(Esc $t.ink);--on:$(Esc $t.onAccent);--f:'$(Esc $t.font)';--w:$($t.weight)"
+    if ($t.italic) { $style += ';--fs:italic' }
+    $fontFaces[$t.font] = $t
+  }
+  $icon = if ($a.icon) { "<img class=""icon"" src=""/assets/icons/$($a.id).png"" alt="""" width=""72"" height=""72"">" }
+          else { "<span class=""icon mark"" aria-hidden=""true"">$(Esc $a.name.Substring(0,1))</span>" }
+  $get = ''; $qr = ''
+  if ($a.package) {
+    $u = & $playUrl $a
+    $get = "<a class=""get"" href=""$u"">$(Esc $a.statusText)<span class=""arrow"" aria-hidden=""true""> &#8594;</span></a>"
+    $qr  = "<img class=""qr"" src=""/assets/qr/$($a.id).svg"" alt=""QR code: $(Esc $a.name) on Google Play"" width=""92"" height=""92"" loading=""lazy"">"
+  }
+  $more = if ($a.pages) { "<nav class=""more"" aria-label=""$(Esc $a.name)""><a href=""/$($a.id)/"">About</a><a href=""/$($a.id)/privacy/"">Privacy</a><a href=""/$($a.id)/terms/"">Terms</a></nav>" } else { '' }
+@"
+        <li class="tile" style="$style">
+          $icon
+          <h3 class="name">$(Esc $a.name)</h3>
+          <p class="line">$(Esc $a.line)</p>
+          <div class="install">$get$qr</div>
+          $more
+        </li>
+"@
+}
+$faceFile = @{ 'Bricolage Grotesque' = 'bricolage-grotesque-800.ttf'; 'Instrument Sans' = 'instrument-sans-600.ttf';
+               'Inter' = 'inter-600.ttf'; 'Cormorant Garamond' = 'cormorant-garamond-italic.ttf'; 'Rubik' = 'rubik-600.ttf' }
+$faces = ($fontFaces.Keys | Sort-Object | ForEach-Object {
+  $t = $fontFaces[$_]
+  $style = if ($t.italic) { 'font-style:italic;' } else { '' }
+  "@font-face{font-family:'$_';${style}font-weight:$($t.weight);font-display:swap;src:url(/assets/fonts/home-$($faceFile[$_])) format('truetype')}"
+}) -join "`n"
+
 # ---- studio covers, if they have been rendered ----------------------------
 $covers = Join-Path $root 'shelf\marketing\covers\images'
 $ogTag = ''; $touchTag = ''
@@ -106,40 +149,10 @@ if (Test-Path (Join-Path $covers 'avatar-small.png')) {
   $touchTag = '<link rel="apple-touch-icon" href="/apple-touch-icon.png">'
 }
 
-# ---- the app cards ----------------------------------------------------------
-$cards = foreach ($a in $data.apps) {
-  if ($a.icon) {
-    $icon = "<img class=""icon"" src=""/assets/icons/$($a.id).png"" alt="""" width=""72"" height=""72"" loading=""lazy"">"
-  } else {
-    $ground = if ($a.ground) { "--mark-ground:$(Esc $a.ground);" } else { '' }
-    $icon = "<span class=""icon mark"" style=""$ground"" aria-hidden=""true"">$(Esc $a.name.Substring(0,1))</span>"
-  }
-  # An app anyone can install leads with the way to install it.
-  $play = if ($a.package) { "<a class=""play"" href=""https://play.google.com/store/apps/details?id=$($a.package)"">Google Play</a>" } else { '' }
-  $links = ''; $nameHtml = Esc $a.name
-  if ($a.pages) {
-    $nameHtml = "<a href=""/$($a.id)/"">$(Esc $a.name)</a>"
-    $links = "<span class=""links"">$play<a href=""/$($a.id)/"">About</a><a href=""/$($a.id)/privacy/"">Privacy</a><a href=""/$($a.id)/terms/"">Terms</a></span>"
-  }
-@"
-        <li class="app" style="--accent:$(Esc $a.accent)">
-          $icon
-          <div>
-            <h3>$nameHtml</h3>
-            <p class="line">$(Esc $a.line)</p>
-            <div class="meta">
-              <span class="status $(Esc $a.status)">$(Esc $a.statusText)</span>
-              $links
-            </div>
-          </div>
-        </li>
-"@
-}
-
 $n = @($data.apps).Count
 $page = [System.IO.File]::ReadAllText((Join-Path $here 'src\index.html'), $utf8)
-$page = $page.Replace('<!--APPS-->', ($cards -join "`n")).
-              Replace('<!--COUNT-->', "$n apps").
+$page = $page.Replace('<!--SHELF-->', ($shelf -join "`n")).Replace('/*FONT_FACES*/', $faces).
+              Replace('<!--COUNT-->', "$n").
               Replace('<!--YEAR-->', (Get-Date).Year.ToString()).
               Replace('<!--OG_IMAGE-->', $ogTag).
               Replace('<!--TOUCH_ICON-->', $touchTag)
