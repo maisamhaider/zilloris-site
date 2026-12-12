@@ -47,7 +47,7 @@
 
   <div class="body">
 <p><strong>App:</strong> One Ayat (<code>com.zilloris.oneayat</code>)<br>
-<strong>Updated:</strong> 6 December 2026<br>
+<strong>Updated:</strong> 12 December 2026<br>
 <strong>Contact:</strong> <a href="mailto:support@zilloris.com">support@zilloris.com</a></p>
 
 <h2>The short version</h2>
@@ -66,7 +66,7 @@
 <h2>What leaves the phone</h2>
 <p><strong>Adding a translation.</strong> The app downloads it from api.alquran.cloud. Like any web request, that server sees your phone's IP address and which translation was asked for. Nothing else is sent: no identifier, and nothing about what you read.</p>
 <p><strong>Sharing.</strong> When you tap share, Android hands that one ayat, or the app's link, to the app you choose.</p>
-<p><strong>Crash reports.</strong> If One Ayat stops unexpectedly, it sends a report to Firebase Crashlytics, which is Google&rsquo;s. The report says where in the code it broke, with the kind of phone, the Android version, how much memory was free and how long the app had been running. It does not carry the ayah you were reading, your days, your bookmarks, your translations or any text of yours. It is there so that a fault can be fixed rather than guessed at.</p>
+<p><strong>Crash reports.</strong> If One Ayat stops unexpectedly, it sends a report to Firebase Crashlytics, which is Google&rsquo;s. The report says where in the code it broke, with the kind of phone, the Android version, how much memory was free and how long the app had been running. It does not carry the ayah you were reading, your days, your bookmarks, your translations or any text of yours. It does carry an installation number that Firebase gives this copy of the app, so that two reports from the same phone can be told apart; it is not your name, your email or your device, nobody here can look you up by it, and clearing the app&rsquo;s data or reinstalling gives you a new one. It is there so that a fault can be fixed rather than guessed at.</p>
 
 <p><strong>Settings the app reads.</strong> When it starts, One Ayat asks Firebase Remote Config for a few values: where this policy and the terms live, and whether a newer version should be offered. That is the app reading, not sending &mdash; nothing about you goes with the request, though like any web request the server sees your phone&rsquo;s address.</p>
 
@@ -94,6 +94,8 @@
 
 <h2>Changes</h2>
 <p>If this policy changes, the date above changes with it, and the copy inside the app is updated with the app.</p>
+
+<p>12 December 2026: said plainly that a crash report carries an installation number, which was true before and was not written down.</p>
 
 <h2>Contact</h2>
 <p>Questions about this policy: <a href="mailto:support@zilloris.com">support@zilloris.com</a></p>
