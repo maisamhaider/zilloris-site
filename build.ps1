@@ -31,6 +31,7 @@ Copy-Item (Join-Path $here 'src\site.css')    $docs
 Copy-Item (Join-Path $here 'src\home.css')    $docs
 Copy-Item (Join-Path $here 'src\404.html')    $docs
 Copy-Item (Join-Path $here 'src\favicon.svg') $docs
+Copy-Item (Join-Path $here 'src\logo*.svg')    $docs
 Copy-Item (Join-Path $here 'src\app-base.css') (Join-Path $docs 'assets\app-base.css')
 New-Item -ItemType Directory -Force (Join-Path $docs 'assets\themes') | Out-Null
 Copy-Item (Join-Path $here 'src\themes\*.css') (Join-Path $docs 'assets\themes')
@@ -136,16 +137,19 @@ $faces = ($fontFaces.Keys | Sort-Object | ForEach-Object {
   "@font-face{font-family:'$_';${style}font-weight:$($t.weight);font-display:swap;src:url(/assets/fonts/home-$($faceFile[$_])) format('truetype')}"
 }) -join "`n"
 
-# ---- studio covers, if they have been rendered ----------------------------
-$covers = Join-Path $root 'shelf\marketing\covers\images'
+# ---- the studio's link preview and home-screen icon, if they have been rendered ----
+# Logo chosen 13 Dec 2026; made by src/final_dot.py and src/social.py in review/brand/zilloris/2026-12
+$brand = Join-Path $root 'review\brand\zilloris'
+$og    = Join-Path $brand 'accounts\pictures\link-preview.png'
+$touch = Join-Path $brand '2026-12\final-dot\web\apple-touch-icon.png'
 $ogTag = ''; $touchTag = ''
-if (Test-Path (Join-Path $covers 'og-image.png')) {
-  Copy-Item (Join-Path $covers 'og-image.png') (Join-Path $docs 'assets\og.png')
+if (Test-Path $og) {
+  Copy-Item $og (Join-Path $docs 'assets\og.png')
   $ogTag = '<meta property="og:image" content="https://zilloris.com/assets/og.png">' + "`n" +
            '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
 } else { $warnings += 'No studio og-image rendered: link previews will have no picture' }
-if (Test-Path (Join-Path $covers 'avatar-small.png')) {
-  Copy-Item (Join-Path $covers 'avatar-small.png') (Join-Path $docs 'apple-touch-icon.png')
+if (Test-Path $touch) {
+  Copy-Item $touch (Join-Path $docs 'apple-touch-icon.png')
   $touchTag = '<link rel="apple-touch-icon" href="/apple-touch-icon.png">'
 }
 
