@@ -19,6 +19,16 @@ a{color:inherit;text-underline-offset:3px}
 .logo{display:block;width:auto;height:32px}
 .mast{padding-block:clamp(40px,8vw,96px) clamp(36px,6vw,64px)}
 h1{font-family:var(--disp);font-weight:700;letter-spacing:-.025em;line-height:.92;font-size:clamp(44px,8vw,112px);margin:0;max-width:12ch;text-wrap:balance}
+/* The name wall (owner, 13 Dec 2026): the studio's name repeated, one coloured dot per app on
+   Google Play. Made by review/brand/zilloris/2026-12/src/site_wall.py. Not on phones: no room. */
+.hero{position:relative}
+.hero h1{position:relative}
+@media (min-width:721px){
+  body{overflow-x:clip}
+  .hero::before{content:"";position:absolute;top:-64px;bottom:-26px;right:calc((100% - 100vw)/2);width:min(60vw,960px);
+    background:url(/wall.svg) right top/clamp(560px,78vw,1000px) auto no-repeat;
+    -webkit-mask:linear-gradient(90deg,transparent 4%,#000 44%);mask:linear-gradient(90deg,transparent 4%,#000 44%)}
+}
 .promise{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));border-top:1px solid var(--line)}
 .promise li{padding:16px 16px 0 0;border-right:1px solid var(--line);margin-right:16px;font-size:20px;line-height:1.25}
 .promise li:last-child{border-right:0}

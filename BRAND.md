@@ -86,6 +86,13 @@ it never competes with them.
 - Re-check every promise when an app goes on Play (`onPlay: true`), and when an
   app adds a dependency for ads, billing or sign-in.
 
+## Changed by the owner, 13 Dec 2026: logo, heading font, background
+
+New logo (name in Baloo 2 with the dot with eyes as its "o"), headings in Baloo 2,
+and the name wall behind the headline on wide screens, one coloured dot per app on
+Google Play. This replaces Bricolage Grotesque for the studio. Files and rules:
+review/brand/zilloris/2026-12/final-dot/README.md.
+
 ## The studio's own look (home page, 7 Dec 2026)
 
 Owner picked direction B, "Spines": a dark, neutral studio page; every app on

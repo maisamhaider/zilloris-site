@@ -32,6 +32,7 @@ Copy-Item (Join-Path $here 'src\home.css')    $docs
 Copy-Item (Join-Path $here 'src\404.html')    $docs
 Copy-Item (Join-Path $here 'src\favicon.svg') $docs
 Copy-Item (Join-Path $here 'src\logo*.svg')    $docs
+Copy-Item (Join-Path $here 'src\wall.svg')     $docs
 Copy-Item (Join-Path $here 'src\app-base.css') (Join-Path $docs 'assets\app-base.css')
 New-Item -ItemType Directory -Force (Join-Path $docs 'assets\themes') | Out-Null
 Copy-Item (Join-Path $here 'src\themes\*.css') (Join-Path $docs 'assets\themes')
