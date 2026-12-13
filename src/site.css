@@ -3,8 +3,8 @@
    privacy promises should not hand every visitor's address to a third party
    just to draw its name. */
 
-@font-face { font-family: "Bricolage Grotesque"; font-weight: 800; font-display: swap;
-             src: url("/assets/fonts/bricolage-grotesque-800.ttf") format("truetype"); }
+@font-face { font-family: "Baloo 2"; font-weight: 700; font-display: swap;
+             src: url("/assets/fonts/baloo2-latin-700.ttf") format("truetype"); }
 @font-face { font-family: "Instrument Sans"; font-weight: 400; font-display: swap;
              src: url("/assets/fonts/instrument-sans-400.ttf") format("truetype"); }
 @font-face { font-family: "Geist Mono"; font-weight: 400; font-display: swap;
@@ -16,7 +16,7 @@
   --line: #CBCEC5; --line-2: #B7BBB1;
   --chrome: #24382F; --chrome-soft: #DCE8E0;
   --sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --disp: "Bricolage Grotesque", var(--sans);
+  --disp: "Baloo 2", var(--sans);
   --mono: "Geist Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
   color-scheme: light dark;
 }
@@ -122,5 +122,5 @@ footer {
 
 /* ---- 404 ---- */
 .lost { min-height: 70vh; display: grid; align-content: center; gap: 14px; }
-.lost h1 { font-family: var(--disp); font-weight: 800; font-size: clamp(44px, 9vw, 96px); letter-spacing: -.03em; line-height: .95; margin: 0; }
+.lost h1 { font-family: var(--disp); font-weight: 700; font-size: clamp(44px, 9vw, 96px); letter-spacing: -.03em; line-height: .95; margin: 0; }
 .lost p { margin: 0; color: var(--ink-2); }
