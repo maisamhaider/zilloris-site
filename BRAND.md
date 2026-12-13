@@ -23,8 +23,12 @@ The owner: "say Mobile App studio not android, because iOS will come too" and
 
 ## The promises
 
-### 1. One app, one job.
-Each app solves one problem and says so in one line.
+### 1. Simple apps for everyday problems.
+Each app says what it is for in one line.
+
+**Not a public promise any more (owner, 13 Dec 2026):** "One app, one job" and "one
+app, one problem". Apps grow, and a broken promise costs trust. It stays an internal
+rule for deciding what to build; never write it on the site, in bios, posts or listings.
 
 | App | Its one line (`apps.json`) |
 |---|---|
@@ -35,7 +39,7 @@ Each app solves one problem and says so in one line.
 | Arkiv | A safe place for your family's papers. |
 | One Ayat | One ayah a day, and the whole Qur'an to read. |
 
-This is the studio rule (owner, 5 Oct 2026): it counts problems, not features.
+The internal rule (owner, 5 Oct 2026) counts problems, not features.
 It is a design rule, so code can't prove it; the one-line test above is the check.
 
 ### 2. Free. No ads. Nothing to buy.
@@ -80,7 +84,7 @@ it never competes with them.
 
 - The home page headline is the studio's purpose, in the owner's words (7 Dec
   2026): "Apps for problems worth solving." Under it, the promises as a numbered
-  line: "One app. One job.", then "Today: free, no ads, no account needed.",
+  line: "Simple apps for everyday problems.", then "Today: free, no ads, no account needed.",
   then its own look (shown too: every app on the shelf is in its own colours).
 - Any new public sentence about the studio goes through this file first.
 - Re-check every promise when an app goes on Play (`onPlay: true`), and when an
@@ -98,7 +102,7 @@ review/brand/zilloris/2026-12/final-dot/README.md.
 Owner picked direction B, "Spines": a dark, neutral studio page; every app on
 the shelf stands in its own accent colour and display type, with a Play link and
 a Play QR code (QR hidden on phones). Headline "Apps for problems worth solving." (owner, 7 Dec 2026; never "small
-apps": bigger apps will come), with "One app. One job." as the first promise. The founder, Maisam Haider, is named; no one else.
+apps": bigger apps will come), with "Simple apps for everyday problems." as the first line (13 Dec 2026). The founder, Maisam Haider, is named; no one else.
 
 Design Registry clash check (`clash-check.pl`, studio colours #141618 #ECEDE8
 #A3A89F #2C3034): colours pass, all near-neutral, nearest is Naqosh "Muted"

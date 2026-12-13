@@ -74,7 +74,7 @@
       "package": "com.zilloris.sabr",
       "accent": "#D89A2B",
       "tile": { "ground": "#EEEAE1", "ink": "#101418", "onAccent": "#101418", "font": "Cormorant Garamond", "weight": 500, "italic": true },
-      "icon": "sabr/design/icon/export/store/play-store-512.png"
+      "icon": "sabr/design/icon/heron/out/ic_play_512.png"
     },
     {
       "id": "arkiv",
