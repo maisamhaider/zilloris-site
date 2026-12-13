@@ -10,6 +10,17 @@ Checked 7 Dec 2026 against the apps with `onPlay: true` in `apps.json`: One Page
 Manuscript, Note Bolt, Sabr, Arkiv. One Ayat is checked too, so the promises still
 hold the day it goes live. Note Bolt is Raheel's app: its repo was read, not changed.
 
+## Changed by the owner, 13 Dec 2026: not promises for ever
+
+The owner: "say Mobile App studio not android, because iOS will come too" and
+"ads free and no accounts are only for one year". So:
+
+- The studio is **a mobile app studio**. Do not say iOS apps exist until one does.
+- Free, no ads and no account are true **today**, not for ever. In public always
+  say "today", never "never", "always" or "not one".
+- The exact end date is not set. Before ads, prices or accounts start, change the
+  site, the bios, the Play listings and the policies of the apps concerned first.
+
 ## The promises
 
 ### 1. One app, one job.
@@ -69,8 +80,8 @@ it never competes with them.
 
 - The home page headline is the studio's purpose, in the owner's words (7 Dec
   2026): "Apps for problems worth solving." Under it, the promises as a numbered
-  line: "One app. One job.", then free and nothing to buy, no ads, no account
-  needed, its own look (shown too: every app on the shelf is in its own colours).
+  line: "One app. One job.", then "Today: free, no ads, no account needed.",
+  then its own look (shown too: every app on the shelf is in its own colours).
 - Any new public sentence about the studio goes through this file first.
 - Re-check every promise when an app goes on Play (`onPlay: true`), and when an
   app adds a dependency for ads, billing or sign-in.
