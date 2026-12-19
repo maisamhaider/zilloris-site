@@ -46,23 +46,23 @@
   <h1><span class="mark">Privacy Policy</span></h1>
 
   <div class="body">
-<p class="effective">Effective 13-Dec-2026</p>
+<p class="effective">Effective 26-Dec-2026</p>
 <p class="intro">Manuscript is made by Zilloris. This policy explains what the app does with information, in the same plain register the app uses.</p>
 <p class="short">The short version. Your writing stays on your phone. Manuscript has no account, no login, no server of its own, and no way to send your draft anywhere. What does leave your phone is a small amount of information about how the app is used and when it crashes. It cannot contain any part of your draft, for a reason set out below.</p>
 <h2>What the app keeps on your phone</h2>
-<p>Everything you make in Manuscript lives on the device and only on the device.</p>
+<p>Everything you make in Manuscript lives on the device, and only there unless you save a copy somewhere else.</p>
 <ul><li>The pages. Each page is a plain <code>.txt</code> file in the app’s private storage. Plain text, no markup, nothing added.</li>
 <li>The record of the writing. A local database holds the draft’s title, the form you chose, page numbers, page dates, word counts, which days you wrote, your kept lines, your red-pen strikes and your chapter names. Kept lines and strikes are stored as positions in a page — the start and end of a range — not as copies of the words.</li>
-<li>Your settings. Page size, the hour you picked, the hour the ink dries, whether the notification is on, typewriter mode, whether the lock is on, the text size, and the initial you sign the contract with.</li>
+<li>Your settings. Page size, the hour you picked, the hour the ink dries, whether the notification is on, typewriter mode, whether the lock is on, the text size, whether sounds and vibration are on, the file automatic backups go to and how often, and the initial you sign the contract with.</li>
 </ul>
-<p>Two of these are free text you type yourself: the draft title and any chapter titles. Like everything else here, they stay on the phone.</p>
-<p>Android does not copy any of this either. The app switches off Android’s automatic backup, and its backup rules exclude the files, the database and the settings from both Google Drive backup and phone-to-phone transfer. Your draft is not in your Google account.</p>
+<p>Three of these are free text you type yourself: the draft title, any chapter titles and any page names. Like everything else here, they stay on the phone.</p>
+<p>Android does not copy any of this either. The app switches off Android’s automatic backup, and its backup rules exclude the files, the database and the settings from both Google Drive backup and phone-to-phone transfer. Your draft is not in your Google account. The only copy that leaves the app is one you ask for: a file you export, or automatic backups to a file you pick (below).</p>
 <p>We never receive any of it. There is no server to receive it with.</p>
 <h2>What is collected and sent</h2>
 <p>Manuscript uses five Google services. Google acts as our data processor: it handles this information on our instructions, to run these services for us.</p>
 <h3>1. Firebase Analytics — how the app is used</h3>
 <p>What the app itself reports. Two kinds of thing, and nothing else.</p>
-<p><em>Which screen you are on.</em> One of eighteen fixed names, sent when the screen changes: <code>a1_splash</code>, <code>a2_what</code>, <code>a3_when</code>, <code>a4_bring</code>, <code>b1_page</code>, <code>b2_dry</code>, <code>b3_desk</code>, <code>b4_keep</code>, <code>b6_dried</code>, <code>c1_drawer</code>, <code>c3_import</code>, <code>c4_resurrect</code>, <code>c5_you</code>, <code>c7_outline</code>, <code>c9_pages</code>, <code>c10_copy</code>, <code>c12_guide</code>, <code>c13_legal</code>.</p>
+<p><em>Which screen you are on.</em> One of nineteen fixed names, sent when the screen changes: <code>a0_story</code>, <code>a1_splash</code>, <code>a2_what</code>, <code>a3_when</code>, <code>a4_bring</code>, <code>b1_page</code>, <code>b2_dry</code>, <code>b3_desk</code>, <code>b4_keep</code>, <code>b6_dried</code>, <code>c1_drawer</code>, <code>c3_import</code>, <code>c4_resurrect</code>, <code>c5_you</code>, <code>c7_outline</code>, <code>c9_pages</code>, <code>c10_copy</code>, <code>c12_guide</code>, <code>c13_legal</code>.</p>
 <p><em>That something happened.</em> Seventeen events, each a fixed name: setup started, setup signed, drafts brought in, drafts skipped, page dried, night entered, desk opened, drawer opened, outline opened, import started, draft resurrected, update prompt shown, update prompt answered, update installed, privacy policy opened, terms of use opened, guide opened.</p>
 <p>Five of them carry one extra detail, of three kinds, and nothing else does:</p>
 <ul><li>How a draft arrived — the word <code>file</code>, on “drafts brought in” and “import started”. Not the draft. Not its name.</li>
@@ -80,7 +80,7 @@
 <p>It does not collect the advertising identifier — see The advertising identifier below.</p>
 <h3>2. Firebase Crashlytics — when the app breaks</h3>
 <p>If Manuscript crashes, a crash report goes to Google. It contains the stack trace (the sequence of code locations, by class, method and line), your device model, the Android version, app state at the moment of the crash, and an installation identifier that links reports from the same install.</p>
-<p>The app adds exactly one piece of its own information to a crash report: the name of the screen that was open, from the eighteen names listed above.</p>
+<p>The app adds exactly one piece of its own information to a crash report: the name of the screen that was open, from the nineteen names listed above.</p>
 <p>Crash reports contain no page text. To be precise rather than reassuring: a crash inside the file-handling code could include a file path, and those paths contain a draft’s internal identifier and a page number. Those identifiers are random strings, not titles, and the path names a file — it does not contain what is in it.</p>
 <h3>3. Firebase Remote Config — four settings</h3>
 <p>Once per cold start, at most once an hour, the app asks Google for four values: which update policy is in force, the minimum app version, the address of this privacy policy, and the address of the terms of use. The request carries the installation identifier, the app and SDK versions, your language, time zone, and the network address it comes from. The app puts nothing of its own into it.</p>
@@ -108,7 +108,7 @@
 <h2>What is never collected</h2>
 <p>None of the following is collected, in any build, by the app or by anything in it:</p>
 <ul><li>Your writing. No page, no sentence, no fragment, in any event, any crash report or any request.</li>
-<li>Draft titles, chapter titles, kept lines or strikes.</li>
+<li>Draft titles, chapter titles, page names, kept lines or strikes.</li>
 <li>Your initial — the short signature you type during setup. It is stored on the phone and written into a copy you export yourself. It is never sent anywhere.</li>
 <li>An account of any kind. There is no sign-up, no login, no password field and no account system in the app.</li>
 <li>Your name, email address, phone number or postal address. There is nowhere in Manuscript to type any of them.</li>
@@ -144,12 +144,13 @@
 <h2>Your rights, and which button each one is</h2>
 <p>In this app, most of these are something you already hold rather than something you have to ask us for.</p>
 <p>To see your information (access). It is on your phone. Your pages are in “the pages”, reached from the stack on the desk. Your writing record is the desk, the keep and the outline. We hold no copy to show you.</p>
-<p>To take it with you (portability). Open you → a copy of everything. Two exports, both to a file you choose in your phone’s own file picker:</p>
+<p>To take it with you (portability). Open you → a copy of everything. Three ways, each to a file you choose in your phone’s own file picker:</p>
 <ul><li>the words — a plain <code>.txt</code> of the draft on the desk, readable in any editor, no app needed.</li>
 <li>everything, to put back — a <code>.manuscript</code> file: every draft including the ones in the drawer, every page in full, every date, the days, the keep, the strikes, the chapters and your settings. It is plain readable JSON, and it is the file that restores onto a new phone.</li>
+<li>automatically — the same .manuscript file, written again by itself into one file you pick: on Google Drive, or in a folder on your phone. Every day, every week or every month, as you choose, and on Wi-Fi only unless you allow mobile data. It is off until you pick a place. Manuscript hands the file to the app that holds it; for Google Drive, the Drive app does the upload, under its own settings. Nothing is sent to us.</li>
 </ul>
 <p>To delete it (erasure).</p>
-<ul><li><em>On the phone:</em> you → delete everything. It cancels the app’s scheduled work, deletes every page file, empties every table, and clears every setting, and then puts you back at the first screen. There is no undo. The sheet offers “write a copy first” above it for that reason.</li>
+<ul><li><em>On the phone:</em> you → delete everything. It cancels the app’s scheduled work, deletes every page file, empties every table, and clears every setting, and then puts you back at the first screen. It also stops automatic backups and lets go of the backup file. The file itself stays where you put it, and is yours to delete there. There is no undo. The sheet offers “write a copy first” above it for that reason.</li>
 <li><em>Uninstalling</em> removes everything the app stored, and nothing comes back if you reinstall — there is no backup of it anywhere.</li>
 <li><em>At Google:</em> “delete everything” wipes your phone, not Google’s records. To have the analytics and crash information associated with your installation deleted, write to us at the address below. We will need you to tell us which installation, and we may not be able to identify it once the app has been uninstalled.</li>
 </ul>
@@ -164,15 +165,16 @@
 <p>We do not share personal information for cross-context behavioural advertising. Manuscript runs no ads, is linked to no advertising account, and builds no advertising audiences. As explained above, the app does not collect the advertising identifier at all — the permissions the analytics library would have brought with it are removed from the manifest.</p>
 <p>California residents have the right to know what personal information is collected, to have it deleted, to correct it, and not to be discriminated against for exercising those rights. The section above tells you how to exercise each one; the answer is usually a button in the app.</p>
 <h2>Security</h2>
-<p>What protects your writing. Your draft sits in the app’s private storage, which Android keeps separate from other apps on the device: on an ordinary, unmodified phone, no other app can read it. Modern Android devices encrypt their storage, so the file is protected by your screen lock in the same way the rest of your phone is. Automatic backup is switched off, so no copy is made to Google Drive or handed to a new phone during a transfer. Information sent to Google travels over an encrypted connection.</p>
+<p>What protects your writing. Your draft sits in the app’s private storage, which Android keeps separate from other apps on the device: on an ordinary, unmodified phone, no other app can read it. Modern Android devices encrypt their storage, so the file is protected by your screen lock in the same way the rest of your phone is. Android’s own automatic backup is switched off, so it makes no copy to Google Drive and hands none to a new phone during a transfer. Information sent to Google travels over an encrypted connection.</p>
 <p>What does not protect it, stated plainly. The app adds no encryption of its own. Your pages are ordinary text files and the database is an ordinary database. That is a deliberate choice — your words in a plain format you can always read — but it means the protection is your device’s, not ours. On a phone that has been rooted or otherwise opened up, the draft is readable.</p>
 <p>The optional lock. In you → lock with screen lock you can ask the app to open only after your phone’s own screen lock: a fingerprint, your face, or the phone’s PIN, pattern or password. Android checks it, not the app. Manuscript is told only whether you unlocked, and never receives or stores a fingerprint, a face or a code. While the lock is on, the app also hides its pages from the recent-apps screen and from screenshots. It is a lock on the screen, not encryption: it keeps the pages from someone holding your unlocked phone. It is off unless you turn it on, and it is not copied into a <code>.manuscript</code> file.</p>
-<p>A copy you export is yours to look after. A <code>.manuscript</code> file contains every word you have written, unencrypted, with no password on it. Whoever holds that file holds the book. If you save one into a cloud folder, it is in that cloud, under that provider’s terms, and we have no way to know or to help. The same is true of a <code>.txt</code> export.</p>
-<p class="warning">And because there is no copy anywhere but your phone, we cannot help you recover one. A lost, wiped or broken phone means a lost draft unless you exported a copy yourself. That is the cost of the promise, and we would rather say it than let you find out.</p>
+<p>A copy you export is yours to look after. A <code>.manuscript</code> file contains every word you have written, unencrypted, with no password on it. Whoever holds that file holds the book. If you save one into a cloud folder, it is in that cloud, under that provider’s terms, and we have no way to know or to help. The same is true of a <code>.txt</code> export, and of the file automatic backups write: it is the same .manuscript file, renewed.</p>
+<p class="warning">And because we hold no copy, we cannot help you recover one. A lost, wiped or broken phone means a lost draft unless you exported a copy yourself or turned on automatic backups. That is the cost of the promise, and we would rather say it than let you find out.</p>
 <h2>Changes to this policy</h2>
 <p>If this policy changes in a way that affects what is collected or why, we will update it here, change the effective date at the top, and note what changed. A change that materially widens what we collect will be announced in the app’s release notes on Google Play before it takes effect, and the app will point at this page from you → privacy policy.</p>
 <p>What changed on 16-Sep-2026: the optional lock, described under Security. Nothing new is collected or sent.</p>
 <p>What changed on 13-Dec-2026: scanning a page you wrote on paper, described here on 12-Dec-2026, was taken out before any version with it was released, so it never ran on your phone. From version 1.3 the daily reminder is booked as an alarm, so it still comes after the phone restarts; that sends nothing.</p>
+<p>What changed on 26-Dec-2026: from version 1.9 you can name a page, and you can let the app back up by itself to one file you pick. Page names stay on the phone and go into your copies. The backup is the same .manuscript file you could always export. The first screen is now one short story, and its name, a0_story, joins the list of screen names we count. Nothing else new is sent.</p>
 <p>We will not add a way to collect your writing. If that ever changed, it would be an opt-in that asked you first and explained itself, not a quiet edit here.</p>
 <h2>Who we are, and how to reach us</h2>
 <p>Manuscript is published by Zilloris, the data controller for the information described in this policy.</p>
