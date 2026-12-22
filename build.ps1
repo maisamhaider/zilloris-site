@@ -77,6 +77,10 @@ $ffmpeg = Get-ChildItem "$env:LOCALAPPDATA\Microsoft\WinGet\Packages" -Recurse -
           Select-Object -First 1 -ExpandProperty FullName
 $data = Get-Content (Join-Path $here 'apps.json') -Raw -Encoding UTF8 | ConvertFrom-Json
 $warnings = @()
+# Each icon's address carries a short fingerprint of the file (?v=...), so a
+# new icon reaches every browser at once instead of after its saved copy
+# expires (the plum One Page icon lingered after the opal one went up, 22 Dec 2026).
+$iconV = @{}
 
 # Only apps with a build on Google Play appear on the home page (owner's rule,
 # 22 Sep 2026). Their documents are a separate question: Play asks for a live
@@ -94,6 +98,7 @@ foreach ($a in @($data.apps) + @($paged | Where-Object { -not $_.onPlay })) {
   $dst = Join-Path $docs "assets\icons\$($a.id).png"
   if ($ffmpeg) { & $ffmpeg -y -loglevel error -i $src -vf 'scale=192:192:flags=lanczos' $dst }
   else         { Copy-Item $src $dst; $warnings += "ffmpeg not found - $($a.name)'s icon copied at full size" }
+  $iconV[$a.id] = (Get-FileHash $dst -Algorithm SHA256).Hash.Substring(0, 8).ToLower()
 }
 
 # ---- QR codes and the shelf's cut-down fonts (tools/home-assets.py) -------
@@ -111,7 +116,7 @@ $shelf = foreach ($a in $data.apps) {
     if ($t.italic) { $style += ';--fs:italic' }
     $fontFaces[$t.font] = $t
   }
-  $icon = if ($a.icon) { "<img class=""icon"" src=""/assets/icons/$($a.id).png"" alt="""" width=""72"" height=""72"">" }
+  $icon = if ($a.icon) { "<img class=""icon"" src=""/assets/icons/$($a.id).png?v=$($iconV[$a.id])"" alt="""" width=""72"" height=""72"">" }
           else { "<span class=""icon mark"" aria-hidden=""true"">$(Esc $a.name.Substring(0,1))</span>" }
   $get = ''; $qr = ''
   if ($a.package) {
@@ -224,9 +229,9 @@ foreach ($a in $paged) {
                  Replace('{{DESCRIPTION}}', (Esc "$h1 for $($a.name), an Android app by Zilloris.")).
                  Replace('{{CANONICAL}}', "https://zilloris.com/$($a.id)/$($d.path)").
                  Replace('{{BRAND_ICON}}', $(if ($a.icon) {
-                   "<img class=""brand-icon"" src=""/assets/icons/$($a.id).png"" alt="""" width=""48"" height=""48"">"
+                   "<img class=""brand-icon"" src=""/assets/icons/$($a.id).png?v=$($iconV[$a.id])"" alt="""" width=""48"" height=""48"">"
                  } else { '' })).
-                 Replace('{{ID}}', $a.id).Replace('{{DOC}}', $d.doc).
+                 Replace('{{ICONV}}', $(if ($iconV[$a.id]) { $iconV[$a.id] } else { '0' })).Replace('{{ID}}', $a.id).Replace('{{DOC}}', $d.doc).
                  Replace('{{NAME}}', (Esc $a.name)).Replace('{{NAV}}', $nav).
                  Replace('{{H1}}', (Esc $h1)).Replace('{{STATUS}}', $status).
                  Replace('{{CONTENT}}', $body)

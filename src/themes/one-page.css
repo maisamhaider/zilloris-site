@@ -1,6 +1,7 @@
-/* One Page - Marginalia: a paperback annotated in highlighter, with hard
-   3px ink sticker shadows. Tokens from one-page's Theme.kt via the Design
-   Registry. */
+/* One Page - ink on cream with opal as its one material (since 1.13, 22 Dec
+   2026): white opal (#CBCDC7, milk + 30% opal) marks the title and the chosen
+   tab, opal (#525E54) for links. Hard ink sticker shadows kept. Tokens from
+   the Design Registry. */
 
 @font-face { font-family: "Bricolage Grotesque"; font-weight: 800; font-display: swap;
              src: url("/assets/fonts/bricolage-grotesque-800.ttf") format("truetype"); }
@@ -12,12 +13,12 @@
              src: url("/assets/fonts/geist-mono-400.ttf") format("truetype"); }
 
 :root {
-  --ground: #F8F5EE; --card: #FFFDF7; --ink: #211C15; --muted: #6B6254;
-  --line: #D9D1BF; --hl: #F7E339; --pink: #FF64B8; --blue: #2743E8;
+  --ground: #EEE9DD; --card: #FFFDF8; --ink: #24221D; --muted: #6E685C;
+  --line: #D9D3C5; --hl: #CBCDC7; --opal: #525E54;
   --display-font: "Bricolage Grotesque", "Instrument Sans", system-ui, sans-serif;
   --body-font: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono-font: "Geist Mono", ui-monospace, Consolas, monospace;
-  --link: #2743E8; --accent-strong: #2743E8; --code-bg: #F1EBDC;
+  --link: #525E54; --accent-strong: #525E54; --code-bg: #F1EBDC;
 }
 
 .apphead { border-bottom: 2px solid var(--ink); }
