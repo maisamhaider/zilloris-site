@@ -10,9 +10,9 @@
       "status": "live",
       "statusText": "On Google Play",
       "package": "com.zilloris.onepage",
-      "accent": "#F7E339",
-      "tile": { "ground": "#F8F5EE", "ink": "#211C15", "onAccent": "#211C15", "font": "Bricolage Grotesque", "weight": 800 },
-      "icon": "review/posts/one-page/icon-v3/final-flat/3/play-icon-512.png",
+      "accent": "#525E54",
+      "tile": { "ground": "#EEE9DD", "ink": "#24221D", "onAccent": "#EFEBDF", "font": "Bricolage Grotesque", "weight": 800 },
+      "icon": "review/posts/one-page/icon-v3/opal/final-b3/play-icon-512.png",
       "blogger": {
         "privacy": "https://zilloris.blogspot.com/2026/09/one-page-privacy-policy.html",
         "terms": "https://zilloris.blogspot.com/2026/09/one-page-terms-of-use.html"
