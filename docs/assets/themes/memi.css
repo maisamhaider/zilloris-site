@@ -1,0 +1,23 @@
+/* Memi - the blue and lilac cooking pot. Blue for the words that matter, lilac behind the header;
+   no pink, no green (owner, Dec 2026). Gabarito sets the headings as in the app; Hanken Grotesk
+   sets the words, because the app ships only heavy weights of its own text font. */
+
+@font-face { font-family: "Gabarito"; font-weight: 800; font-display: swap;
+             src: url("/assets/fonts/gabarito-800.ttf") format("truetype"); }
+@font-face { font-family: "Hanken Grotesk"; font-weight: 100 900; font-display: swap;
+             src: url("/assets/fonts/hanken-grotesk.ttf") format("truetype-variations"); }
+
+:root {
+  --ground: #FAF9FE; --head-bg: #DCD0F2; --ink: #17203A; --muted: #505A76;
+  --line: rgba(23, 32, 58, .14); --blue: #1F4FB5;
+  --display-font: "Gabarito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --body-font: "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono-font: ui-monospace, Consolas, monospace;
+  --link: #1F4FB5; --accent-strong: #1F4FB5; --code-bg: #ECE6F8;
+}
+
+h1, h2, h3, .brand-name { font-family: var(--display-font); font-weight: 800; }
+h1, .body h2 { color: var(--blue); }
+.brand-name { font-size: 26px; }
+.tabs a { font-weight: 600; border-radius: 999px; }
+.tabs a[aria-current="page"] { background: var(--blue); color: #FFFFFF; }

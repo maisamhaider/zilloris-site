@@ -53,6 +53,7 @@ $fonts = @{
   'note-taking\app\src\main\res\font\inter_semibold.ttf'          = 'inter-600.ttf'
   'arkiv\app\src\main\res\font\rubik_regular.ttf'                 = 'rubik-400.ttf'
   'arkiv\app\src\main\res\font\rubik_semibold.ttf'                = 'rubik-600.ttf'
+  'potino\app\src\main\res\font\gabarito_extrabold.ttf'          = 'gabarito-800.ttf'
   'pontil\app\src\main\res\font\newsreader_italic.ttf'            = 'newsreader-italic.ttf'
   'pontil\app\src\main\res\font\manrope.ttf'                      = 'manrope.ttf'
   'mother-tongue\app\src\main\assets\fonts\baloo2.ttf'            = 'baloo2.ttf'
@@ -184,6 +185,8 @@ foreach ($a in $paged) {
   # An app with accounts also has "Delete account" (Google Play asks for a web page that says how):
   # content/<id>/delete-account.html, only where it exists
   $appDocs = @($docsList)
+  # legalOnly=true: privacy and terms only, no About page yet (Memi, 31 Dec 2026)
+  if ($a.legalOnly) { $appDocs = @($docsList | Where-Object { $_.doc -ne 'about' }) }
   # An app may also publish its licences and credits (the list its Settings show): content/<id>/licences.html,
   # only where it exists
   if (Test-Path (Join-Path $here "content\$($a.id)\licences.html")) {
@@ -235,6 +238,8 @@ foreach ($a in $paged) {
                  Replace('{{NAME}}', (Esc $a.name)).Replace('{{NAV}}', $nav).
                  Replace('{{H1}}', (Esc $h1)).Replace('{{STATUS}}', $status).
                  Replace('{{CONTENT}}', $body)
+    # Without an About page the header's name leads to the privacy page, not to an address that does not exist
+    if ($a.legalOnly) { $html = $html.Replace("class=""brand"" href=""/$($a.id)/""", "class=""brand"" href=""/$($a.id)/privacy/""") }
     $dir = Join-Path $docs "$($a.id)\$($d.path)"
     New-Item -ItemType Directory -Force $dir | Out-Null
     Write-Text (Join-Path $dir 'index.html') $html

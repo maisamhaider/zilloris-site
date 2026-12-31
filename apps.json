@@ -143,6 +143,18 @@
       "statusText": "In development",
       "accent": "#4E6A1F",
       "icon": "one-ayat/marketing/covers/images/icon-512.png"
+    },
+    {
+      "id": "memi",
+      "name": "Memi",
+      "onPlay": false,
+      "pages": true,
+      "legalOnly": true,
+      "line": "What to cook tonight.",
+      "status": "dev",
+      "statusText": "In development",
+      "accent": "#1F4FB5",
+      "icon": "what-to-eat/design/icon-final/D/store-512.png"
     }
   ]
 }

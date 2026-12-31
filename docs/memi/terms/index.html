@@ -1,0 +1,83 @@
+<!doctype html>
+<!--
+  One app page: About, Privacy or Terms. build.ps1 fills the {{...}} slots.
+
+  THE APPS PARSE THIS PAGE. One Page and Manuscript download the published
+  policy and set it in their own type, so this structure is a contract, not
+  just a layout:
+
+    <main>            the document region - the apps read inside it
+    <h1>              the document's title
+    <h2>              a section; three or more, or the app refuses the page
+    header, nav, footer   skipped by the parsers - keep chrome outside <main>
+
+  Manuscript's documents also carry classes the parser reads: num, effective,
+  intro, short, warning, legalese. Change any of this and both apps fall back
+  to the older text built into them, with nothing to tell us it happened.
+  Check with the app's parser after a structural change (manuscript's
+  LegalHtmlTest, one-page's LegalHtmlTest), not by eye.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Use — Memi</title>
+<meta name="description" content="Terms of Use for Memi, an Android app by Zilloris.">
+<link rel="canonical" href="https://zilloris.com/memi/terms/">
+<meta property="og:title" content="Terms of Use — Memi">
+<meta property="og:url" content="https://zilloris.com/memi/terms/">
+<link rel="icon" href="/assets/icons/memi.png?v=2e43df2c" type="image/png">
+<link rel="stylesheet" href="/assets/app-base.css">
+<link rel="stylesheet" href="/assets/themes/memi.css">
+</head>
+<body class="app-memi doc-terms">
+
+<header class="apphead">
+  <div class="inner">
+    <a class="brand" href="/memi/privacy/">
+      <img class="brand-icon" src="/assets/icons/memi.png?v=2e43df2c" alt="" width="48" height="48">
+      <span class="brand-name">Memi</span>
+    </a>
+    <nav class="tabs" aria-label="Memi"><a href="/memi/privacy/">Privacy</a><a href="/memi/terms/" aria-current="page">Terms</a></nav>
+  </div>
+</header>
+
+<main class="page">
+  <h1><span class="mark">Terms of Use</span></h1>
+
+  <div class="body">
+<p><strong>App:</strong> Memi (<code>com.zilloris.memi</code>)<br>
+<strong>Updated:</strong> 31 December 2026<br>
+<strong>Contact:</strong> <a href="mailto:support@zilloris.com">support@zilloris.com</a></p>
+<h2>Using the app</h2>
+<p>Memi is an app for Android that picks a meal for tonight, helps you buy what is missing and cooks with you, step by step. Today it is free to download, it has no account and it has no ads.</p>
+<p>Memi is made for adults, 18 and over.</p>
+<h2>You are the cook</h2>
+<p>Recipes, times and amounts are help, not a promise. Kitchens, pans and foods are different. Check yourself that food is cooked through before you eat it, and follow the label of what you buy.</p>
+<p>Take care with heat, knives and hot water, and stay near a pan that is on. A reminder or a timer can come late or not at all, for example when your phone is off, silent or saving battery. Do not trust it alone.</p>
+<h2>Allergies and foods you don't eat</h2>
+<p>Memi leaves out meals with the foods you marked, going by its own recipes. It cannot know what is in the pack you buy. If you have an allergy, read every label yourself.</p>
+<p>Memi is not a diet or health app, and it does not give medical advice.</p>
+<h2>Your data is yours</h2>
+<p>What you tell Memi stays on your phone. We never receive it, so we cannot read it or bring it back. If you remove Memi, it is gone, unless your phone's own backup kept a copy.</p>
+<h2>No warranty</h2>
+<p>Memi is provided as it is. To the extent the law allows, the app and its maker are not liable for a spoiled meal, lost data, lost time or harm from cooking.</p>
+<p>Nothing here removes rights you have as a consumer that cannot be excluded under the law where you live.</p>
+<h2>Services we do not run</h2>
+<p>Google Play gives you the app and its updates, and Google Play's terms apply to that. Google Firebase receives something only if you said yes to "Help me get better?": crash reports (Crashlytics) and usage counts (Google Analytics for Firebase). GitHub Pages publishes both texts at <code>zilloris.com</code>. What each of them receives is in the <a href="/memi/privacy/">privacy policy</a>.</p>
+<h2>Changes</h2>
+<p>These terms may change with a future version. The new text is then on this page, and the date at the top changes with it.</p>
+<h2>Contact</h2>
+<p>Questions about these terms: <a href="mailto:support@zilloris.com">support@zilloris.com</a></p>
+  </div>
+</main>
+
+<footer class="appfoot">
+  <div class="inner">
+    <span>Memi is made by <a href="/">Zilloris</a></span>
+    <a href="mailto:support@zilloris.com">support@zilloris.com</a>
+  </div>
+</footer>
+
+</body>
+</html>

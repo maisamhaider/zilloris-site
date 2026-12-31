@@ -1,0 +1,99 @@
+<!doctype html>
+<!--
+  One app page: About, Privacy or Terms. build.ps1 fills the {{...}} slots.
+
+  THE APPS PARSE THIS PAGE. One Page and Manuscript download the published
+  policy and set it in their own type, so this structure is a contract, not
+  just a layout:
+
+    <main>            the document region - the apps read inside it
+    <h1>              the document's title
+    <h2>              a section; three or more, or the app refuses the page
+    header, nav, footer   skipped by the parsers - keep chrome outside <main>
+
+  Manuscript's documents also carry classes the parser reads: num, effective,
+  intro, short, warning, legalese. Change any of this and both apps fall back
+  to the older text built into them, with nothing to tell us it happened.
+  Check with the app's parser after a structural change (manuscript's
+  LegalHtmlTest, one-page's LegalHtmlTest), not by eye.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Memi</title>
+<meta name="description" content="Privacy Policy for Memi, an Android app by Zilloris.">
+<link rel="canonical" href="https://zilloris.com/memi/privacy/">
+<meta property="og:title" content="Privacy Policy — Memi">
+<meta property="og:url" content="https://zilloris.com/memi/privacy/">
+<link rel="icon" href="/assets/icons/memi.png?v=2e43df2c" type="image/png">
+<link rel="stylesheet" href="/assets/app-base.css">
+<link rel="stylesheet" href="/assets/themes/memi.css">
+</head>
+<body class="app-memi doc-privacy">
+
+<header class="apphead">
+  <div class="inner">
+    <a class="brand" href="/memi/privacy/">
+      <img class="brand-icon" src="/assets/icons/memi.png?v=2e43df2c" alt="" width="48" height="48">
+      <span class="brand-name">Memi</span>
+    </a>
+    <nav class="tabs" aria-label="Memi"><a href="/memi/privacy/" aria-current="page">Privacy</a><a href="/memi/terms/">Terms</a></nav>
+  </div>
+</header>
+
+<main class="page">
+  <h1><span class="mark">Privacy Policy</span></h1>
+
+  <div class="body">
+<p><strong>App:</strong> Memi (<code>com.zilloris.memi</code>)<br>
+<strong>Updated:</strong> 31 December 2026<br>
+<strong>Contact:</strong> <a href="mailto:support@zilloris.com">support@zilloris.com</a></p>
+<h2>The short version</h2>
+<p>What you tell Memi stays on your phone: your dinner time, the foods you don't eat, your plan and your boxes. Memi never sends them to us. Today there is no account and there are no ads.</p>
+<p>Only if you say yes in the app ("Yes, help"), Memi sends two things to Google Firebase: crash reports when something breaks, and counts of which buttons are used. You can switch this off at any time.</p>
+<p>Until you say yes, Memi itself sends nothing.</p>
+<h2>What Memi stores, and where</h2>
+<p>Memi keeps these in its own private storage on your phone: your dinner time, how many people eat, the time of your trip to the shop, the foods you don't eat, tonight's plan, the meals you cooked or passed over, your boxes in the fridge and freezer, what Memi learned (such as how fast you cook, what you did not have at home and the days you could not cook), your settings, and your answer to "Help me get better?".</p>
+<p>Memi uses them only to choose a meal, to help you cook and to remind you. We have no server that holds them, so we cannot see them.</p>
+<h2>What Memi sends only if you say yes</h2>
+<p>Memi asks once: "Help me get better?" Until you press "Yes, help", no crash report and no usage count is sent. "Not now" means no. You can change your answer in Settings, under More settings, with the switch "Help Memi get better".</p>
+<p><strong>Crash reports (Firebase Crashlytics).</strong> If Memi breaks, a report is sent so we can repair it. It holds the technical trace, the app version, your phone's model and maker, its Android version, the phone's state at that moment (such as free memory and storage, and whether it is rooted) and a random installation number. A short note that Memi was opened is sent too, so we can see what share of visits end in a crash. A report can also list the last few usage counts before the fault.</p>
+<p><strong>Usage counts (Google Analytics for Firebase).</strong> A count says that something was done: a plan was made, cooking was started, a dinner was done, a timer was started, "Something else" was pressed, or a reminder was answered and which kind of reminder it was. It never says which meal, which foods, how many boxes or what your dinner time is, and never anything you type.</p>
+<p>Google Analytics adds some facts of its own to the counts: when it was sent, a random number for this copy of Memi, the day Memi was first opened, how long it was open, the app version, your phone's model and Android version, your language, where the app was installed from, and the country, region and city that Google works out from your network address.</p>
+<p>Memi does not use the advertising identifier. It is switched off and its permission is removed.</p>
+<h2>Opening this page from Memi</h2>
+<p>When you open this policy or the terms from Memi, your browser loads a page from <code>zilloris.com</code>, which is on GitHub Pages. That is an ordinary web request: it carries your network address, and nothing you told Memi.</p>
+<h2>Who handles it, and for how long</h2>
+<p>Firebase and Google Analytics are run for us by Google, which handles this data on our behalf, as described in <a href="https://policies.google.com/privacy">Google's privacy policy</a>. We do not sell it, and we do not use it for ads.</p>
+<p>Crash reports are kept for 90 days. Single usage counts, and the random number they are kept under, are deleted after 2 months. Totals made from them, such as how many people started a timer in a month, carry no identifier and can be kept longer.</p>
+<h2>Permissions</h2>
+<p><strong>Notifications</strong>, if you allow them, are for Memi's reminders and the kitchen timer. Your phone makes them itself; no message comes from a server. They can show the name of tonight's meal or what to buy, also on your lock screen. You can hide or stop them in your phone's settings.</p>
+<p><strong>Running in front and keeping the phone awake</strong> are only used while a kitchen timer you started is running, so it rings on time. Memi also starts after your phone restarts, to set your reminders again.</p>
+<p><strong>Internet</strong> is only used for the crash reports and usage counts, after a yes. For the same two things Memi may check whether the phone is connected.</p>
+<p>Memi does not ask for your location, your contacts, your camera or your files.</p>
+<h2>Sharing a meal</h2>
+<p>When you share a meal, only that picture goes out, and only to the app you choose. After that, the rules of that app apply.</p>
+<h2>Backup</h2>
+<p>If the backup of your phone is on, Android may keep a copy of Memi's data with your own Google account. It is your copy: we cannot see it. It holds everything Memi keeps, also your answer to "Help me get better?". You can switch backup off in your phone's settings.</p>
+<h2>Deleting your data</h2>
+<p>"Forget all of this", under What Memi learned, clears what Memi learned about you. To delete everything on the phone, remove Memi or clear its data in your phone's settings. A copy that Android's backup made is removed in the settings of that backup.</p>
+<p>The switch "Help Memi get better" stops new reports and counts at once. A few counts made just before that may still go out in the next minutes. What was already sent is kept under a random number, not your name, and is deleted after the times above. For questions about it, write to <a href="mailto:support@zilloris.com">support@zilloris.com</a>.</p>
+<h2>Children</h2>
+<p>Memi is made for adults, 18 and over. It never asks for a name, an email address or an age.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new text is on this page and the date at the top changes with it.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:support@zilloris.com">support@zilloris.com</a></p>
+  </div>
+</main>
+
+<footer class="appfoot">
+  <div class="inner">
+    <span>Memi is made by <a href="/">Zilloris</a></span>
+    <a href="mailto:support@zilloris.com">support@zilloris.com</a>
+  </div>
+</footer>
+
+</body>
+</html>
